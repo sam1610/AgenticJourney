@@ -1,0 +1,18 @@
+[project]
+name = "agenticjourney"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "bedrock-agentcore>=1.21.0",
+    "boto3>=1.43.73",
+    "mcp>=1.29.0",
+    "strands-agents>=1.52.0",
+    "streamlit>=1.61.1",
+]
+
+[tool.uv.workspace]
+members = [
+    "AgentLb0/expense-tracker",
+]
