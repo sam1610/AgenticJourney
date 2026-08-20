@@ -16,6 +16,18 @@
       "runtimeVersion": "PYTHON_3_14",
       "networkMode": "PUBLIC",
       "protocol": "HTTP"
+    },
+    {
+      "name": "DynamoDbMcp",
+      "build": "CodeZip",
+      "entrypoint": "main.py",
+      "codeLocation": "app/DynamoDbMcp/",
+      "runtimeVersion": "PYTHON_3_14",
+      "networkMode": "PUBLIC",
+      "instrumentation": {
+        "enableOtel": false
+      },
+      "protocol": "MCP"
     }
   ],
   "memories": [],

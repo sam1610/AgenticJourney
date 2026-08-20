@@ -1,3 +1,22 @@
 {
-  "targets": {}
+  "targets": {
+    "default": {
+      "resources": {
+        "runtimes": {
+          "SupprtAgent": {
+            "runtimeId": "AgentLab0_SupprtAgent-VIoco65BME",
+            "runtimeArn": "arn:aws:bedrock-agentcore:us-east-1:559846026818:runtime/AgentLab0_SupprtAgent-VIoco65BME",
+            "roleArn": "arn:aws:iam::559846026818:role/AgentCore-AgentLab0-defau-ApplicationAgentSupprtAge-4Y2rkcq1ePtZ"
+          },
+          "DynamoDbMcp": {
+            "runtimeId": "AgentLab0_DynamoDbMcp-IC1jUX9rIu",
+            "runtimeArn": "arn:aws:bedrock-agentcore:us-east-1:559846026818:runtime/AgentLab0_DynamoDbMcp-IC1jUX9rIu",
+            "roleArn": "arn:aws:iam::559846026818:role/AgentCore-AgentLab0-defau-ApplicationAgentDynamoDbM-ej3munoo1JgT"
+          }
+        },
+        "stackName": "AgentCore-AgentLab0-default",
+        "deployHash": "8103fe17f1f40c5d"
+      }
+    }
+  }
 }
